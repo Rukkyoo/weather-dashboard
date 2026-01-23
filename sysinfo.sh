@@ -1,5 +1,6 @@
 #!/bin/bash
 
+# Function to display basic system information
 basic_system_info() {
 	echo "--- Basic System Info ---"
 	echo "Date & Time: " $(date)
@@ -10,6 +11,7 @@ basic_system_info() {
 	echo "-----------------------"
 	
 }
+# Function to display basic network information
 basic_network_info() {
 	echo " ---Network Info ---"
 	echo "Hostname: " $(hostname)

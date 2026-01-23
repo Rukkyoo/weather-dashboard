@@ -45,6 +45,7 @@
 	while true; do
 	read -p "Check for another city? (y/n): " choice
 
+	# Logic for validating user input
 	case "$choice" in
 	y|Y) fetch_weather_data ;;
 	n|N) echo "Goodbye, come back soon."

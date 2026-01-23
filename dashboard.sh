@@ -1,7 +1,9 @@
 #!/bin/bash
 
-source ./sysinfo.sh
+	# Load external script
+	source ./sysinfo.sh
 
+	# Main menu loop
 	while true; do
 	echo "1. Check Weather"
 	echo "2. View System Info"
@@ -10,6 +12,7 @@ source ./sysinfo.sh
 
 	read -p "Choice: " choice
 
+	# Logic for validating user input
 	case $choice in
 	1) ./weather.sh ;;
 	2) basic_system_info ;;
