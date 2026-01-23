@@ -1,0 +1,108 @@
+========== WEATHER DASHBOARD - EXAMPLE OUTPUTS ==========
+
+--- EXAMPLE 1: Main Dashboard Menu ---
+1. Check Weather
+2. View System Info
+3. View Network Info
+4. Exit
+Choice: 
+
+--- EXAMPLE 2: Weather.sh Output (New York) ---
+Hello there!, enter a city name to view what the weather is like there
+Enter City: New York
+Fetching weather data for New York...
+=== Weather Information ===
+City: New York
+Temperature: 5°C
+Condition: Cloudy
+Humidity: 72%
+Wind Speed: 12 km/h
+
+Check for another city? (y/n): y
+
+Enter City: Tokyo
+Fetching weather data for Tokyo...
+=== Weather Information ===
+City: Tokyo
+Temperature: 15°C
+Condition: Sunny
+Humidity: 55%
+Wind Speed: 8 km/h
+
+Check for another city? (y/n): n
+Goodbye, come back soon.
+
+--- EXAMPLE 3: System Info Output ---
+--- Basic System Info ---
+Date & Time:  Thu Jan 23 10:45:32 UTC 2026
+Username:  michael
+Current Directory:  /home/michael/weather-dashboard
+Home Directory:  Desktop Documents Downloads Pictures Public Templates Videos
+Files in Current Dir:  8
+-----------------------
+
+--- EXAMPLE 4: Network Info Output ---
+ ---Network Info ---
+Hostname:  michael-workstation
+Google IP:   142.251.41.14
+Internet Status: Connected
+-----------------------
+
+--- EXAMPLE 5: Full Dashboard Session ---
+1. Check Weather
+2. View System Info
+3. View Network Info
+4. Exit
+Choice: 2
+
+--- Basic System Info ---
+Date & Time:  Thu Jan 23 10:50:15 UTC 2026
+Username:  michael
+Current Directory:  /home/michael/weather-dashboard
+Home Directory:  Desktop Documents Downloads Pictures Public Templates Videos
+Files in Current Dir:  8
+-----------------------
+
+Press Enter to continue...
+
+1. Check Weather
+2. View System Info
+3. View Network Info
+4. Exit
+Choice: 3
+
+ ---Network Info ---
+Hostname:  michael-workstation
+Google IP:   142.251.41.14
+Internet Status: Connected
+-----------------------
+
+Press Enter to continue...
+
+1. Check Weather
+2. View System Info
+3. View Network Info
+4. Exit
+Choice: 1
+
+Hello there!, enter a city name to view what the weather is like there
+Enter City: London
+Fetching weather data for London...
+=== Weather Information ===
+City: London
+Temperature: 8°C
+Condition: Partly cloudy
+Humidity: 65%
+Wind Speed: 15 km/h
+
+Check for another city? (y/n): n
+Press Enter to continue...
+
+1. Check Weather
+2. View System Info
+3. View Network Info
+4. Exit
+Choice: 4
+Goodbye, come back soon.
+
+========== END OF EXAMPLES ==========
