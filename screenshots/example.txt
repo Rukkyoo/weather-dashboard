@@ -7,12 +7,12 @@
 4. Exit
 Choice: 
 
---- EXAMPLE 2: Weather.sh Output (New York) ---
+--- EXAMPLE 2: Weather.sh Output (Atlanta) ---
 Hello there!, enter a city name to view what the weather is like there
-Enter City: New York
-Fetching weather data for New York...
+Enter City: Atlanta
+Fetching weather data for Atlanta...
 === Weather Information ===
-City: New York
+City: Atlanta
 Temperature: 5°C
 Condition: Cloudy
 Humidity: 72%
@@ -34,17 +34,17 @@ Goodbye, come back soon.
 
 --- EXAMPLE 3: System Info Output ---
 --- Basic System Info ---
-Date & Time:  Thu Jan 23 10:45:32 UTC 2026
-Username:  michael
-Current Directory:  /home/michael/weather-dashboard
-Home Directory:  Desktop Documents Downloads Pictures Public Templates Videos
-Files in Current Dir:  8
+Date & Time:  Fri Jan 23 01:29:00 WAT 2026
+Username:  rukkyoo
+Current Directory:  /mnt/c/Users/Michael/Desktop/Rise-Academy/weather-dashboard
+Home Directory:  altschool-baraka-2025-2nd-semester-exam ansible-webserver aws awscliv2.zip bashbook clear clear.pub hosts.ini playbook.yml snap tf-key-pair.pem zero zero.pub
+Files in Current Dir:  5
 -----------------------
 
 --- EXAMPLE 4: Network Info Output ---
  ---Network Info ---
-Hostname:  michael-workstation
-Google IP:   142.251.41.14
+Hostname:  DESKTOP-NHMHQNK
+Google IP:  2c0f:fb50:4003:801::200e
 Internet Status: Connected
 -----------------------
 
@@ -56,11 +56,11 @@ Internet Status: Connected
 Choice: 2
 
 --- Basic System Info ---
-Date & Time:  Thu Jan 23 10:50:15 UTC 2026
-Username:  michael
-Current Directory:  /home/michael/weather-dashboard
-Home Directory:  Desktop Documents Downloads Pictures Public Templates Videos
-Files in Current Dir:  8
+Date & Time:  Fri Jan 23 01:29:00 WAT 2026
+Username:  rukkyoo
+Current Directory:  /mnt/c/Users/Michael/Desktop/Rise-Academy/weather-dashboard
+Home Directory:  altschool-baraka-2025-2nd-semester-exam ansible-webserver aws awscliv2.zip bashbook clear clear.pub hosts.ini playbook.yml snap tf-key-pair.pem zero zero.pub
+Files in Current Dir:  5
 -----------------------
 
 Press Enter to continue...
@@ -72,8 +72,8 @@ Press Enter to continue...
 Choice: 3
 
  ---Network Info ---
-Hostname:  michael-workstation
-Google IP:   142.251.41.14
+Hostname:  DESKTOP-NHMHQNK
+Google IP:  2c0f:fb50:4003:801::200e
 Internet Status: Connected
 -----------------------
 
